@@ -1,0 +1,54 @@
+{
+  "method": "PHP HTTP responses rendered in Chromium with local JS injection; no HTTP browser navigation",
+  "test_records": true,
+  "checks": [
+    {
+      "route": "dashboard",
+      "width": 1440,
+      "file": "dashboard-1440.png",
+      "status": "PASS"
+    },
+    {
+      "route": "portfolio",
+      "width": 1440,
+      "file": "portfolio-1440.png",
+      "status": "PASS"
+    },
+    {
+      "route": "teacher_scenarios",
+      "width": 1440,
+      "file": "teacher_scenarios-1440.png",
+      "status": "PASS"
+    },
+    {
+      "route": "admin_security",
+      "width": 1440,
+      "file": "admin_security-1440.png",
+      "status": "PASS"
+    },
+    {
+      "route": "dashboard",
+      "width": 390,
+      "file": "dashboard-390.png",
+      "status": "PASS"
+    },
+    {
+      "route": "portfolio",
+      "width": 390,
+      "file": "portfolio-390.png",
+      "status": "PASS"
+    },
+    {
+      "route": "teacher_scenarios",
+      "width": 390,
+      "file": "teacher_scenarios-390.png",
+      "status": "PASS"
+    },
+    {
+      "route": "admin_security",
+      "width": 390,
+      "file": "admin_security-390.png",
+      "status": "PASS"
+    }
+  ]
+}
