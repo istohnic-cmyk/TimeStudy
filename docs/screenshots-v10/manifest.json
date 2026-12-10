@@ -1,0 +1,30 @@
+{
+  "method": "Rendering PHP HTTP responses with real temporary SQLite test records; Chromium HTML/CSS only, no JS/navigation",
+  "test_records": true,
+  "checks": [
+    {
+      "route": "my_results",
+      "width": 1440,
+      "file": "my_results-1440.png",
+      "status": "PASS"
+    },
+    {
+      "route": "gradebook",
+      "width": 1440,
+      "file": "gradebook-1440.png",
+      "status": "PASS"
+    },
+    {
+      "route": "my_results",
+      "width": 390,
+      "file": "my_results-390.png",
+      "status": "PASS"
+    },
+    {
+      "route": "gradebook",
+      "width": 390,
+      "file": "gradebook-390.png",
+      "status": "PASS"
+    }
+  ]
+}
