@@ -1,0 +1,125 @@
+{
+  "method": "HTTP response HTML/CSS rendering without browser navigation or JS",
+  "checks": [
+    {
+      "page": "home",
+      "width": 1440,
+      "status": "PASS"
+    },
+    {
+      "page": "workload",
+      "width": 1440,
+      "status": "PASS"
+    },
+    {
+      "page": "faq",
+      "width": 1440,
+      "status": "PASS"
+    },
+    {
+      "page": "about",
+      "width": 1440,
+      "status": "PASS"
+    },
+    {
+      "page": "feedback",
+      "width": 1440,
+      "status": "PASS"
+    },
+    {
+      "page": "login",
+      "width": 1440,
+      "status": "PASS"
+    },
+    {
+      "page": "register",
+      "width": 1440,
+      "status": "PASS"
+    },
+    {
+      "page": "workload-calculated-response",
+      "width": 1440,
+      "status": "PASS"
+    },
+    {
+      "page": "home",
+      "width": 768,
+      "status": "PASS"
+    },
+    {
+      "page": "workload",
+      "width": 768,
+      "status": "PASS"
+    },
+    {
+      "page": "faq",
+      "width": 768,
+      "status": "PASS"
+    },
+    {
+      "page": "about",
+      "width": 768,
+      "status": "PASS"
+    },
+    {
+      "page": "feedback",
+      "width": 768,
+      "status": "PASS"
+    },
+    {
+      "page": "login",
+      "width": 768,
+      "status": "PASS"
+    },
+    {
+      "page": "register",
+      "width": 768,
+      "status": "PASS"
+    },
+    {
+      "page": "workload-calculated-response",
+      "width": 768,
+      "status": "PASS"
+    },
+    {
+      "page": "home",
+      "width": 390,
+      "status": "PASS"
+    },
+    {
+      "page": "workload",
+      "width": 390,
+      "status": "PASS"
+    },
+    {
+      "page": "faq",
+      "width": 390,
+      "status": "PASS"
+    },
+    {
+      "page": "about",
+      "width": 390,
+      "status": "PASS"
+    },
+    {
+      "page": "feedback",
+      "width": 390,
+      "status": "PASS"
+    },
+    {
+      "page": "login",
+      "width": 390,
+      "status": "PASS"
+    },
+    {
+      "page": "register",
+      "width": 390,
+      "status": "PASS"
+    },
+    {
+      "page": "workload-calculated-response",
+      "width": 390,
+      "status": "PASS"
+    }
+  ]
+}
