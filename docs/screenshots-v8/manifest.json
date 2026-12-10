@@ -1,0 +1,594 @@
+{
+  "method": "Rendering PHP HTTP responses with real temporary SQLite test records; Chromium HTML/CSS only, no JS/navigation",
+  "test_records": true,
+  "checks": [
+    {
+      "route": "home",
+      "width": 1440,
+      "file": "home-1440.png",
+      "status": "PASS"
+    },
+    {
+      "route": "course",
+      "width": 1440,
+      "file": "course-1440.png",
+      "status": "PASS"
+    },
+    {
+      "route": "planning",
+      "width": 1440,
+      "file": "planning-1440.png",
+      "status": "PASS"
+    },
+    {
+      "route": "matrix",
+      "width": 1440,
+      "file": "matrix-1440.png",
+      "status": "PASS"
+    },
+    {
+      "route": "pomodoro",
+      "width": 1440,
+      "file": "pomodoro-1440.png",
+      "status": "PASS"
+    },
+    {
+      "route": "smart",
+      "width": 1440,
+      "file": "smart-1440.png",
+      "status": "PASS"
+    },
+    {
+      "route": "procrastination",
+      "width": 1440,
+      "file": "procrastination-1440.png",
+      "status": "PASS"
+    },
+    {
+      "route": "review",
+      "width": 1440,
+      "file": "review-1440.png",
+      "status": "PASS"
+    },
+    {
+      "route": "workload",
+      "width": 1440,
+      "file": "workload-1440.png",
+      "status": "PASS"
+    },
+    {
+      "route": "faq",
+      "width": 1440,
+      "file": "faq-1440.png",
+      "status": "PASS"
+    },
+    {
+      "route": "about",
+      "width": 1440,
+      "file": "about-1440.png",
+      "status": "PASS"
+    },
+    {
+      "route": "feedback",
+      "width": 1440,
+      "file": "feedback-1440.png",
+      "status": "PASS"
+    },
+    {
+      "route": "login",
+      "width": 1440,
+      "file": "login-1440.png",
+      "status": "PASS"
+    },
+    {
+      "route": "register",
+      "width": 1440,
+      "file": "register-1440.png",
+      "status": "PASS"
+    },
+    {
+      "route": "dashboard",
+      "width": 1440,
+      "file": "dashboard-1440.png",
+      "status": "PASS"
+    },
+    {
+      "route": "agenda",
+      "width": 1440,
+      "file": "agenda-1440.png",
+      "status": "PASS"
+    },
+    {
+      "route": "inbox",
+      "width": 1440,
+      "file": "inbox-1440.png",
+      "status": "PASS"
+    },
+    {
+      "route": "schedule",
+      "width": 1440,
+      "file": "schedule-1440.png",
+      "status": "PASS"
+    },
+    {
+      "route": "recurring",
+      "width": 1440,
+      "file": "recurring-1440.png",
+      "status": "PASS"
+    },
+    {
+      "route": "journal",
+      "width": 1440,
+      "file": "journal-1440.png",
+      "status": "PASS"
+    },
+    {
+      "route": "practice",
+      "width": 1440,
+      "file": "practice-1440.png",
+      "status": "PASS"
+    },
+    {
+      "route": "tasks",
+      "width": 1440,
+      "file": "tasks-1440.png",
+      "status": "PASS"
+    },
+    {
+      "route": "categories",
+      "width": 1440,
+      "file": "categories-1440.png",
+      "status": "PASS"
+    },
+    {
+      "route": "goals",
+      "width": 1440,
+      "file": "goals-1440.png",
+      "status": "PASS"
+    },
+    {
+      "route": "priorities",
+      "width": 1440,
+      "file": "priorities-1440.png",
+      "status": "PASS"
+    },
+    {
+      "route": "focus",
+      "width": 1440,
+      "file": "focus-1440.png",
+      "status": "PASS"
+    },
+    {
+      "route": "learning",
+      "width": 1440,
+      "file": "learning-1440.png",
+      "status": "PASS"
+    },
+    {
+      "route": "stats",
+      "width": 1440,
+      "file": "stats-1440.png",
+      "status": "PASS"
+    },
+    {
+      "route": "period_report",
+      "width": 1440,
+      "file": "period_report-1440.png",
+      "status": "PASS"
+    },
+    {
+      "route": "files",
+      "width": 1440,
+      "file": "files-1440.png",
+      "status": "PASS"
+    },
+    {
+      "route": "profile",
+      "width": 1440,
+      "file": "profile-1440.png",
+      "status": "PASS"
+    },
+    {
+      "route": "smart_plan",
+      "width": 1440,
+      "file": "smart_plan-1440.png",
+      "status": "PASS"
+    },
+    {
+      "route": "steps",
+      "width": 1440,
+      "file": "steps-1440.png",
+      "status": "PASS"
+    },
+    {
+      "route": "habits",
+      "width": 1440,
+      "file": "habits-1440.png",
+      "status": "PASS"
+    },
+    {
+      "route": "weekly_review",
+      "width": 1440,
+      "file": "weekly_review-1440.png",
+      "status": "PASS"
+    },
+    {
+      "route": "notes",
+      "width": 1440,
+      "file": "notes-1440.png",
+      "status": "PASS"
+    },
+    {
+      "route": "course_progress",
+      "width": 1440,
+      "file": "course_progress-1440.png",
+      "status": "PASS"
+    },
+    {
+      "route": "deadlines",
+      "width": 1440,
+      "file": "deadlines-1440.png",
+      "status": "PASS"
+    },
+    {
+      "route": "recommendations",
+      "width": 1440,
+      "file": "recommendations-1440.png",
+      "status": "PASS"
+    },
+    {
+      "route": "teacher",
+      "width": 1440,
+      "file": "teacher-1440.png",
+      "status": "PASS"
+    },
+    {
+      "route": "review_work",
+      "width": 1440,
+      "file": "review_work-1440.png",
+      "status": "PASS"
+    },
+    {
+      "route": "questions",
+      "width": 1440,
+      "file": "questions-1440.png",
+      "status": "PASS"
+    },
+    {
+      "route": "teacher_stats",
+      "width": 1440,
+      "file": "teacher_stats-1440.png",
+      "status": "PASS"
+    },
+    {
+      "route": "admin_home",
+      "width": 1440,
+      "file": "admin_home-1440.png",
+      "status": "PASS"
+    },
+    {
+      "route": "admin_users",
+      "width": 1440,
+      "file": "admin_users-1440.png",
+      "status": "PASS"
+    },
+    {
+      "route": "admin_lessons",
+      "width": 1440,
+      "file": "admin_lessons-1440.png",
+      "status": "PASS"
+    },
+    {
+      "route": "admin_feedback",
+      "width": 1440,
+      "file": "admin_feedback-1440.png",
+      "status": "PASS"
+    },
+    {
+      "route": "admin_audit",
+      "width": 1440,
+      "file": "admin_audit-1440.png",
+      "status": "PASS"
+    },
+    {
+      "route": "admin_security",
+      "width": 1440,
+      "file": "admin_security-1440.png",
+      "status": "PASS"
+    },
+    {
+      "route": "home",
+      "width": 390,
+      "file": "home-390.png",
+      "status": "PASS"
+    },
+    {
+      "route": "course",
+      "width": 390,
+      "file": "course-390.png",
+      "status": "PASS"
+    },
+    {
+      "route": "planning",
+      "width": 390,
+      "file": "planning-390.png",
+      "status": "PASS"
+    },
+    {
+      "route": "matrix",
+      "width": 390,
+      "file": "matrix-390.png",
+      "status": "PASS"
+    },
+    {
+      "route": "pomodoro",
+      "width": 390,
+      "file": "pomodoro-390.png",
+      "status": "PASS"
+    },
+    {
+      "route": "smart",
+      "width": 390,
+      "file": "smart-390.png",
+      "status": "PASS"
+    },
+    {
+      "route": "procrastination",
+      "width": 390,
+      "file": "procrastination-390.png",
+      "status": "PASS"
+    },
+    {
+      "route": "review",
+      "width": 390,
+      "file": "review-390.png",
+      "status": "PASS"
+    },
+    {
+      "route": "workload",
+      "width": 390,
+      "file": "workload-390.png",
+      "status": "PASS"
+    },
+    {
+      "route": "faq",
+      "width": 390,
+      "file": "faq-390.png",
+      "status": "PASS"
+    },
+    {
+      "route": "about",
+      "width": 390,
+      "file": "about-390.png",
+      "status": "PASS"
+    },
+    {
+      "route": "feedback",
+      "width": 390,
+      "file": "feedback-390.png",
+      "status": "PASS"
+    },
+    {
+      "route": "login",
+      "width": 390,
+      "file": "login-390.png",
+      "status": "PASS"
+    },
+    {
+      "route": "register",
+      "width": 390,
+      "file": "register-390.png",
+      "status": "PASS"
+    },
+    {
+      "route": "dashboard",
+      "width": 390,
+      "file": "dashboard-390.png",
+      "status": "PASS"
+    },
+    {
+      "route": "agenda",
+      "width": 390,
+      "file": "agenda-390.png",
+      "status": "PASS"
+    },
+    {
+      "route": "inbox",
+      "width": 390,
+      "file": "inbox-390.png",
+      "status": "PASS"
+    },
+    {
+      "route": "schedule",
+      "width": 390,
+      "file": "schedule-390.png",
+      "status": "PASS"
+    },
+    {
+      "route": "recurring",
+      "width": 390,
+      "file": "recurring-390.png",
+      "status": "PASS"
+    },
+    {
+      "route": "journal",
+      "width": 390,
+      "file": "journal-390.png",
+      "status": "PASS"
+    },
+    {
+      "route": "practice",
+      "width": 390,
+      "file": "practice-390.png",
+      "status": "PASS"
+    },
+    {
+      "route": "tasks",
+      "width": 390,
+      "file": "tasks-390.png",
+      "status": "PASS"
+    },
+    {
+      "route": "categories",
+      "width": 390,
+      "file": "categories-390.png",
+      "status": "PASS"
+    },
+    {
+      "route": "goals",
+      "width": 390,
+      "file": "goals-390.png",
+      "status": "PASS"
+    },
+    {
+      "route": "priorities",
+      "width": 390,
+      "file": "priorities-390.png",
+      "status": "PASS"
+    },
+    {
+      "route": "focus",
+      "width": 390,
+      "file": "focus-390.png",
+      "status": "PASS"
+    },
+    {
+      "route": "learning",
+      "width": 390,
+      "file": "learning-390.png",
+      "status": "PASS"
+    },
+    {
+      "route": "stats",
+      "width": 390,
+      "file": "stats-390.png",
+      "status": "PASS"
+    },
+    {
+      "route": "period_report",
+      "width": 390,
+      "file": "period_report-390.png",
+      "status": "PASS"
+    },
+    {
+      "route": "files",
+      "width": 390,
+      "file": "files-390.png",
+      "status": "PASS"
+    },
+    {
+      "route": "profile",
+      "width": 390,
+      "file": "profile-390.png",
+      "status": "PASS"
+    },
+    {
+      "route": "smart_plan",
+      "width": 390,
+      "file": "smart_plan-390.png",
+      "status": "PASS"
+    },
+    {
+      "route": "steps",
+      "width": 390,
+      "file": "steps-390.png",
+      "status": "PASS"
+    },
+    {
+      "route": "habits",
+      "width": 390,
+      "file": "habits-390.png",
+      "status": "PASS"
+    },
+    {
+      "route": "weekly_review",
+      "width": 390,
+      "file": "weekly_review-390.png",
+      "status": "PASS"
+    },
+    {
+      "route": "notes",
+      "width": 390,
+      "file": "notes-390.png",
+      "status": "PASS"
+    },
+    {
+      "route": "course_progress",
+      "width": 390,
+      "file": "course_progress-390.png",
+      "status": "PASS"
+    },
+    {
+      "route": "deadlines",
+      "width": 390,
+      "file": "deadlines-390.png",
+      "status": "PASS"
+    },
+    {
+      "route": "recommendations",
+      "width": 390,
+      "file": "recommendations-390.png",
+      "status": "PASS"
+    },
+    {
+      "route": "teacher",
+      "width": 390,
+      "file": "teacher-390.png",
+      "status": "PASS"
+    },
+    {
+      "route": "review_work",
+      "width": 390,
+      "file": "review_work-390.png",
+      "status": "PASS"
+    },
+    {
+      "route": "questions",
+      "width": 390,
+      "file": "questions-390.png",
+      "status": "PASS"
+    },
+    {
+      "route": "teacher_stats",
+      "width": 390,
+      "file": "teacher_stats-390.png",
+      "status": "PASS"
+    },
+    {
+      "route": "admin_home",
+      "width": 390,
+      "file": "admin_home-390.png",
+      "status": "PASS"
+    },
+    {
+      "route": "admin_users",
+      "width": 390,
+      "file": "admin_users-390.png",
+      "status": "PASS"
+    },
+    {
+      "route": "admin_lessons",
+      "width": 390,
+      "file": "admin_lessons-390.png",
+      "status": "PASS"
+    },
+    {
+      "route": "admin_feedback",
+      "width": 390,
+      "file": "admin_feedback-390.png",
+      "status": "PASS"
+    },
+    {
+      "route": "admin_audit",
+      "width": 390,
+      "file": "admin_audit-390.png",
+      "status": "PASS"
+    },
+    {
+      "route": "admin_security",
+      "width": 390,
+      "file": "admin_security-390.png",
+      "status": "PASS"
+    }
+  ]
+}
