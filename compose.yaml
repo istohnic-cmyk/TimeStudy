@@ -1,0 +1,35 @@
+services:
+  db:
+    image: mariadb:11.4
+    environment:
+      MARIADB_DATABASE: timestudy
+      MARIADB_USER: timestudy
+      MARIADB_PASSWORD: ${TIMESTUDY_DB_PASSWORD:?Set TIMESTUDY_DB_PASSWORD in .env}
+      MARIADB_ROOT_PASSWORD: ${TIMESTUDY_ROOT_PASSWORD:?Set TIMESTUDY_ROOT_PASSWORD in .env}
+    volumes:
+      - db_data:/var/lib/mysql
+      - ./database/schema.sql:/docker-entrypoint-initdb.d/01-schema.sql:ro
+      - ./database/content.sql:/docker-entrypoint-initdb.d/02-content.sql:ro
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+  web:
+    build: .
+    environment:
+      TIMESTUDY_DSN: mysql:host=db;dbname=timestudy;charset=utf8mb4
+      TIMESTUDY_DB_USER: timestudy
+      TIMESTUDY_DB_PASSWORD: ${TIMESTUDY_DB_PASSWORD:?Set TIMESTUDY_DB_PASSWORD in .env}
+    ports:
+      - "127.0.0.1:8080:80"
+    depends_on:
+      db:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "php", "-r", "require '/var/www/html/app/core.php'; exit((int)db()->query('SELECT COUNT(*) FROM roles')->fetchColumn()===3 ? 0 : 1);"]
+      interval: 5s
+      timeout: 5s
+      retries: 12
+volumes:
+  db_data:

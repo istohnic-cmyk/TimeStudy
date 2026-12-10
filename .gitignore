@@ -1,0 +1,19 @@
+/app/config.php
+*.log
+/tests/*.xlsx
+/tests/*.docx
+.env
+.env.*
+!.env.example
+__pycache__/
+/test-artifacts/
+
+# Local backups and generated artifacts
+*.sqlite
+*.sqlite3
+*.db
+*.sql.gz
+/backups/
+/backup/
+*.pem
+*.key

@@ -1,0 +1,7 @@
+.git
+app/config.php
+.env
+.env.*
+docs/screenshots-v2
+tests/test.docx
+tests/test.xlsx
