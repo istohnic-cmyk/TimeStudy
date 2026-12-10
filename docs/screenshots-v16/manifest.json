@@ -1,0 +1,18 @@
+{
+  "method": "Rendering PHP HTTP responses with real temporary SQLite test records; Chromium HTML/CSS only, no JS/navigation",
+  "test_records": true,
+  "checks": [
+    {
+      "route": "portfolio",
+      "width": 1440,
+      "file": "portfolio-1440.png",
+      "status": "PASS"
+    },
+    {
+      "route": "portfolio",
+      "width": 390,
+      "file": "portfolio-390.png",
+      "status": "PASS"
+    }
+  ]
+}
