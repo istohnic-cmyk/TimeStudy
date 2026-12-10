@@ -1,0 +1,513 @@
+TimeStudy 10.0 — фактические проверки текущей редакции
+Среда: PHP 8.4; временная SQLite БД через тестовый адаптер. Не испытание MySQL.
+--- Синтаксис PHP ---
+No syntax errors detected in app/study_views.php
+No syntax errors detected in app/teacher_stats.php
+No syntax errors detected in app/advice.php
+No syntax errors detected in app/config.example.php
+No syntax errors detected in app/security.php
+No syntax errors detected in app/gradebook.php
+No syntax errors detected in app/workload_views.php
+No syntax errors detected in app/export.php
+No syntax errors detected in app/planning.php
+No syntax errors detected in app/workload.php
+No syntax errors detected in app/content.php
+No syntax errors detected in app/planning_views.php
+No syntax errors detected in app/actions.php
+No syntax errors detected in app/seed.php
+No syntax errors detected in app/groups.php
+No syntax errors detected in app/study.php
+No syntax errors detected in app/inbox.php
+No syntax errors detected in app/core.php
+No syntax errors detected in app/planning_actions.php
+No syntax errors detected in app/analytics.php
+No syntax errors detected in app/calendar_export.php
+No syntax errors detected in app/views.php
+No syntax errors detected in app/progress.php
+No syntax errors detected in app/agenda.php
+No syntax errors detected in public/index.php
+--- Автономные проверки ---
+== tests/unit.php ==
+PASS: HTML escaping
+PASS: quadrant 1
+PASS: quadrant 2
+PASS: quadrant 3
+PASS: quadrant 4
+PASS: valid date
+PASS: valid duration
+PASS: invalid date rejected
+PASS: invalid duration rejected
+PASS: XML escaping
+PASS: XLSX ZIP signature
+PASS: DOCX ZIP signature
+== tests/study.php ==
+PASS: midnight
+PASS: time conversion
+PASS: last minute
+PASS: reject invalid hour
+PASS: reject invalid minute
+PASS: reject ambiguous format
+PASS: time label
+PASS: week Thursday
+PASS: week Sunday
+PASS: invalid week date
+PASS: adjacent blocks
+PASS: one-minute overlap
+PASS: contained block
+PASS: previous adjacent block
+PASS: negative variance
+PASS: positive variance
+PASS: zero tasks
+PASS: completion rounding
+PASS: reversed report period
+PASS: too long report period
+PASS: invalid report date
+PASS: include empty days
+PASS: aggregate separate indicators
+PASS: empty day
+PASS: export correct row
+== tests/planning.php ==
+PASS: weekday bitmask
+PASS: duplicate weekday ignored
+PASS: empty weekday mask rejected
+PASS: invalid weekday rejected
+PASS: non-scalar weekday rejected
+PASS: scheduled Wednesday
+PASS: unscheduled Thursday
+PASS: before start
+PASS: habit completion and streak
+PASS: best streak across non-scheduled days
+PASS: reversed habit period
+PASS: invalid calendar date
+PASS: empty calendar
+PASS: overlapping occupied intervals merged
+PASS: clip busy blocks at workday edges
+PASS: fully occupied day
+PASS: reversed workday
+PASS: deadlines then remaining task
+PASS: first free slot
+PASS: no overlap with class
+PASS: daily study limit respected
+PASS: all tasks placed
+PASS: existing scheduled minutes subtracted
+PASS: overdue task not silently rescheduled
+PASS: unplaced effort retained
+PASS: importance breaks equal deadline
+PASS: rest gap inserted
+PASS: does not schedule in past today
+PASS: completed tasks excluded
+PASS: invalid daily limit
+PASS: mean self-assessment
+PASS: all lowest aspects selected
+PASS: invalid self-assessment
+PASS: step completion summary
+PASS: no steps
+PASS: repeat attempt does not double-count
+PASS: latest answer wins independently of input order
+PASS: all three mastery criteria
+PASS: incomplete lesson
+PASS: course totals
+PASS: course export row
+PASS: late deadline
+PASS: today deadline
+PASS: three day deadline
+PASS: later deadline
+PASS: finished excluded from deadlines
+PASS: Moscow to UTC
+PASS: midnight next day
+PASS: calendar text escaping
+PASS: UTF-8 calendar unfolding
+PASS: calendar line byte limit
+PASS: calendar start in UTC
+PASS: calendar terminator
+PASS: one calendar event
+PASS: invalid calendar interval
+== tests/security_advice.php ==
+PASS: password spaces preserved
+PASS: password array rejected
+PASS: oversize password rejected
+PASS: NUL in password rejected
+PASS: array form value rejected
+PASS: scalar default
+PASS: array scalar rejected
+PASS: current password stamp
+PASS: password change invalidates old session
+PASS: legacy session rejected
+PASS: malformed session rejected
+PASS: minimum file size
+PASS: maximum file size
+PASS: empty file rejected
+PASS: oversize file rejected
+PASS: exact storage quota allowed
+PASS: storage overflow rejected
+PASS: negative usage rejected
+PASS: PDF MIME allowed
+PASS: PHP MIME rejected
+PASS: browser fake path removed
+PASS: directory component removed
+PASS: control character in name rejected
+PASS: dot-dot name rejected
+PASS: long filename rejected
+PASS: empty account suggests first task
+PASS: empty account suggests recording data
+PASS: overdue before routine advice
+PASS: revision prioritized
+PASS: near deadline with unscheduled task
+PASS: unscheduled task without urgent deadline
+PASS: below 70 percent threshold
+PASS: 70 percent boundary
+PASS: above 130 percent threshold
+PASS: 130 percent boundary
+PASS: two days insufficient for comparison
+PASS: zero plan not interpreted as overload
+PASS: active task and no focus session
+PASS: incorrect answer triggers review
+PASS: all correct no repeat advice
+PASS: balanced account gets neutral next step
+PASS: case-insensitive extension
+PASS: PHP extension denied even if plain text
+PASS: extension and MIME must agree
+== tests/workload.php ==
+PASS: gross weekly minutes
+PASS: capacity after mandatory and reserve
+PASS: reserve
+PASS: remaining after tasks
+PASS: round up session count
+PASS: weekly shortage
+PASS: mandatory activities exceed budget
+PASS: round reserve upward
+PASS: no tasks
+PASS: invalid day count
+PASS: array number rejected
+PASS: reserve bounded
+PASS: repeat across two weeks
+PASS: maximum 84 dates
+PASS: period not calendar week
+PASS: duplicate weekdays deduplicated
+PASS: year boundary
+PASS: invalid date
+PASS: maximum weeks
+PASS: empty weekdays
+PASS: adjacent free, intersecting busy
+PASS: conflict title and date
+PASS: invalid interval
+PASS: owner scope required
+PASS: overdue dates
+PASS: literal wildcard escaping
+PASS: priority order
+PASS: sort whitelist
+PASS: default page
+PASS: array search rejected
+PASS: category positive
+PASS: negative pagination rejected
+PASS: search character length
+TOTAL: 33
+== tests/agenda.php ==
+PASS: one active due today
+PASS: one overdue
+PASS: active estimate excludes future and completed
+PASS: completed due today
+PASS: total calendar occupancy
+PASS: only study intervals counted
+PASS: adjacent interval boundary
+PASS: next interval
+PASS: only finished focus sessions
+PASS: future day first event
+PASS: past day no future event
+PASS: empty calendar
+PASS: valid leap date
+PASS: invalid agenda date rejected
+PASS: invalid agenda date rejected
+PASS: valid ID
+PASS: invalid ID rejected
+PASS: invalid ID rejected
+PASS: invalid ID rejected
+PASS: invalid ID rejected
+PASS: invalid ID rejected
+== tests/inbox.php ==
+PASS: only actionable and answered sources
+PASS: far future and completed tasks excluded
+PASS: three-day boundary inclusive
+PASS: overdue label
+PASS: today label
+PASS: upcoming label
+PASS: revision priority
+PASS: feedback links to profile
+PASS: closed goal and pending responses excluded
+PASS: priority sorting
+PASS: source fingerprints unique
+PASS: hex fingerprint length
+PASS: deterministic event generation
+PASS: one mark applies only to matching source
+PASS: empty read set
+PASS: overdue notification does not repeat each day
+PASS: today becomes overdue
+PASS: upcoming becomes today
+PASS: changed deadline invalidates old read state
+PASS: review text change invalidates old mark
+PASS: empty inbox
+== tests/teacher_stats.php ==
+PASS: published lessons only
+PASS: reader count
+PASS: reading rate
+PASS: question coverage rounded
+PASS: correct answer rate
+PASS: average accepted score rounded
+PASS: distinct submission states
+PASS: not started lesson with registered students
+PASS: no questions or attempts
+PASS: no accepted works
+PASS: zero denominator handled
+PASS: distinguish zero from no data
+PASS: export columns align
+PASS: export calculated metrics
+PASS: export missing average
+TOTAL: 15 checks
+== tests/groups.php ==
+PASS: assignment status Не отправлено
+PASS: assignment status Просрочено
+PASS: assignment status Принято
+PASS: assignment status На проверке
+PASS: assignment status На доработке
+PASS: assignment status Доработка: срок истек
+PASS: admin scope
+PASS: teacher group scope
+TOTAL: 8 checks
+== tests/gradebook.php ==
+PASS: assigned pairs
+PASS: accepted count
+PASS: pending count
+PASS: revision count
+PASS: overdue excludes pending and today
+PASS: mean only accepted
+PASS: empty group has no mean
+PASS: resubmission label
+PASS: unknown label
+PASS: export distinguishes missing score
+TOTAL: 10 checks
+--- HTTP / SQL и рендеринг ---
+SQL tables: 27
+PASS: public home
+PASS: public course
+PASS: public planning
+PASS: public matrix
+PASS: public pomodoro
+PASS: public smart
+PASS: public procrastination
+PASS: public review
+PASS: public workload
+PASS: public faq
+PASS: public about
+PASS: public feedback
+PASS: public login
+PASS: public register
+PASS: guest denied dashboard
+PASS: array CSRF rejected
+PASS: register student as student; password hashed
+PASS: login student
+PASS: register other as student; password hashed
+PASS: login other
+PASS: register teacher as student; password hashed
+PASS: login teacher
+PASS: register admin as student; password hashed
+PASS: login admin
+PASS: student page dashboard
+PASS: student page agenda
+PASS: student page inbox
+PASS: student page schedule
+PASS: student page recurring
+PASS: student page journal
+PASS: student page practice
+PASS: student page tasks
+PASS: student page categories
+PASS: student page goals
+PASS: student page priorities
+PASS: student page focus
+PASS: student page learning
+PASS: student page stats
+PASS: student page period_report
+PASS: student page files
+PASS: student page profile
+PASS: student page smart_plan
+PASS: student page steps
+PASS: student page habits
+PASS: student page weekly_review
+PASS: student page notes
+PASS: student page course_progress
+PASS: student page deadlines
+PASS: student page recommendations
+PASS: student page group_assignments
+PASS: student page my_results
+PASS: admin role boundary admin_home
+PASS: admin role boundary admin_users
+PASS: admin role boundary admin_lessons
+PASS: admin role boundary admin_feedback
+PASS: admin role boundary admin_audit
+PASS: admin role boundary admin_security
+PASS: admin role boundary admin_groups
+PASS: teacher role boundary teacher
+PASS: teacher role boundary review_work
+PASS: teacher role boundary questions
+PASS: teacher role boundary teacher_stats
+PASS: teacher role boundary teacher_groups
+PASS: teacher role boundary gradebook
+PASS: teacher denied admin users
+PASS: admin enrolls two students
+PASS: student cannot change enrollment
+PASS: student sees assigned lesson
+PASS: assignment update is unique
+PASS: duplicate email rejected
+PASS: task with foreign keys persisted
+PASS: task text escaped
+PASS: agenda shows own task
+PASS: agenda isolates other user
+PASS: invalid agenda day rejected
+PASS: array task ID rejected
+PASS: foreign task inaccessible and unchanged
+PASS: category rename persisted
+PASS: foreign category cannot change
+PASS: goal edited
+PASS: combined task filters
+PASS: filters respect owner
+PASS: literal wildcard not broad match
+PASS: incomplete step blocks completion
+PASS: completed steps allow task completion
+PASS: overlap rejected, adjacent interval accepted
+PASS: agenda shows saved schedule
+PASS: agenda schedule owner isolation
+PASS: conflict rejects entire recurring series
+PASS: two recurring intervals saved
+PASS: duplicate recurring application rejected
+PASS: journal upsert
+PASS: focus single active and stop
+PASS: quiz answer recorded
+PASS: teacher reviews, student forbidden
+PASS: teacher summary counts only student accounts
+PASS: teacher summary correct aggregate metrics
+PASS: teacher aggregate omits private contents and identity
+PASS: teacher summary uses latest answer without double counting
+PASS: admin can read same aggregate
+PASS: teacher export access restricted
+PASS: teacher export HTTP response
+PASS: teacher export contains aggregate only
+PASS: note persisted
+PASS: habit check persisted
+PASS: transfer removes previous group assignments
+PASS: teacher analytics scoped to own group
+PASS: foreign group analytics rejected
+PASS: foreign group export rejected
+PASS: foreign assignment rejected
+PASS: foreign submission hidden
+PASS: foreign submission update rejected
+PASS: cannot demote assigned teacher
+PASS: assigned work reflects accepted submission
+PASS: gradebook displays accepted score
+PASS: foreign gradebook denied
+PASS: foreign gradebook export denied
+PASS: student cannot read group gradebook
+PASS: gradebook export response
+PASS: gradebook XLSX contains scoped scores without email
+PASS: student sees current result and review history
+PASS: review history isolated by owner
+PASS: submission and acceptance events persisted
+PASS: selected group analytics
+PASS: admin can remove enrollment
+PASS: weekly review persisted
+PASS: feedback reply visible to owner
+PASS: inbox combines deadlines, reviews and replies
+PASS: inbox owner isolation
+PASS: cannot mark another user notification
+PASS: single notification read persisted
+PASS: mark all and unread filter
+PASS: four independent source records
+PASS: changed deadline generates new unread event
+PASS: mark all remains idempotent
+PASS: malformed inbox filter rejected
+PASS: file upload response
+PASS: file stored and downloaded byte-for-byte
+PASS: foreign attachment denied
+PASS: array attachment ID rejected
+PASS: array report date rejected
+PASS: PHP upload rejected
+PASS: valid docx export package
+PASS: valid xlsx export package
+PASS: calendar export
+PASS: recommendations based on stored indicators
+PASS: revision and resubmission history retained; duplicate rejected
+PASS: historic grades retained independently of current grade
+PASS: historical feedback visible to owner
+PASS: historical feedback not visible to other student
+PASS: second session
+PASS: other session revoked after password change
+PASS: current session remains active
+PASS: old password denied
+PASS: new password accepted
+PASS: logout invalidates session
+SQL INTEGRITY: [{'integrity_check': 'ok'}]
+SQL FOREIGN KEY CHECK: []
+PASS VISUAL: my_results 1440
+PASS VISUAL: gradebook 1440
+PASS VISUAL: my_results 390
+PASS VISUAL: gradebook 390
+--- SQL схема ---
+{
+  "tables": 27,
+  "foreign_key_references": 36,
+  "named_indexes": 16,
+  "tables_list": [
+    "roles",
+    "users",
+    "categories",
+    "goals",
+    "tasks",
+    "focus_sessions",
+    "lessons",
+    "lesson_progress",
+    "quiz_questions",
+    "quiz_attempts",
+    "feedback",
+    "attachments",
+    "audit_log",
+    "schedule_blocks",
+    "reflections",
+    "submissions",
+    "task_steps",
+    "habits",
+    "habit_checks",
+    "weekly_reviews",
+    "learning_notes",
+    "request_limits",
+    "notification_reads",
+    "study_groups",
+    "group_members",
+    "group_assignments",
+    "submission_events"
+  ]
+}
+--- Оценка объема ---
+app/actions.php                       165   152
+app/advice.php                         78    63
+app/agenda.php                        116    99
+app/analytics.php                     116    85
+app/calendar_export.php                82    59
+app/content.php                         9     7
+app/core.php                          128    98
+app/export.php                         56    43
+app/gradebook.php                     153   114
+app/groups.php                        210   160
+app/inbox.php                         156   118
+app/planning.php                      237   167
+app/planning_actions.php              365   265
+app/planning_views.php                474   403
+app/progress.php                      218   167
+app/security.php                       71    35
+app/study.php                         199   148
+app/study_views.php                   198   162
+app/teacher_stats.php                 124    96
+app/views.php                         277   270
+app/workload.php                      130    92
+app/workload_views.php                169   138
+public/assets/app.js                   24    18
+public/index.php                      177   167
+TOTAL physical=3932; counted=3126
+MySQL/MariaDB, четыре браузера с навигацией и JS, публикация, история Git — не проверены/не выполнены.

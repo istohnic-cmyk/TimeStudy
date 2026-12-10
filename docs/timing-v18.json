@@ -1,0 +1,29 @@
+{
+  "environment": "PHP built-in server, Unix socket SQLite adapter, small test data; sequential HTTP only, no concurrency or production load",
+  "results": [
+    {
+      "page": "dashboard",
+      "requests": 15,
+      "median_ms": 2.71,
+      "max_ms": 4.55
+    },
+    {
+      "page": "tasks",
+      "requests": 15,
+      "median_ms": 3.26,
+      "max_ms": 7.63
+    },
+    {
+      "page": "portfolio",
+      "requests": 15,
+      "median_ms": 7.58,
+      "max_ms": 18.59
+    },
+    {
+      "page": "insights",
+      "requests": 15,
+      "median_ms": 2.88,
+      "max_ms": 4.56
+    }
+  ]
+}

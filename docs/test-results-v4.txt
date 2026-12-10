@@ -1,0 +1,200 @@
+TimeStudy v4 — local verification
+PHP 8.4.24 (cli) (built: Jul 31 2026 05:11:11) (NTS)
+PDO drivers: 
+PASS: HTML escaping
+PASS: quadrant 1
+PASS: quadrant 2
+PASS: quadrant 3
+PASS: quadrant 4
+PASS: valid date
+PASS: valid duration
+PASS: invalid date rejected
+PASS: invalid duration rejected
+PASS: XML escaping
+PASS: XLSX ZIP signature
+PASS: DOCX ZIP signature
+PASS: midnight
+PASS: time conversion
+PASS: last minute
+PASS: reject invalid hour
+PASS: reject invalid minute
+PASS: reject ambiguous format
+PASS: time label
+PASS: week Thursday
+PASS: week Sunday
+PASS: invalid week date
+PASS: adjacent blocks
+PASS: one-minute overlap
+PASS: contained block
+PASS: previous adjacent block
+PASS: negative variance
+PASS: positive variance
+PASS: zero tasks
+PASS: completion rounding
+PASS: reversed report period
+PASS: too long report period
+PASS: invalid report date
+PASS: include empty days
+PASS: aggregate separate indicators
+PASS: empty day
+PASS: export correct row
+PASS: weekday bitmask
+PASS: duplicate weekday ignored
+PASS: empty weekday mask rejected
+PASS: invalid weekday rejected
+PASS: non-scalar weekday rejected
+PASS: scheduled Wednesday
+PASS: unscheduled Thursday
+PASS: before start
+PASS: habit completion and streak
+PASS: best streak across non-scheduled days
+PASS: reversed habit period
+PASS: invalid calendar date
+PASS: empty calendar
+PASS: overlapping occupied intervals merged
+PASS: clip busy blocks at workday edges
+PASS: fully occupied day
+PASS: reversed workday
+PASS: deadlines then remaining task
+PASS: first free slot
+PASS: no overlap with class
+PASS: daily study limit respected
+PASS: all tasks placed
+PASS: existing scheduled minutes subtracted
+PASS: overdue task not silently rescheduled
+PASS: unplaced effort retained
+PASS: importance breaks equal deadline
+PASS: rest gap inserted
+PASS: does not schedule in past today
+PASS: completed tasks excluded
+PASS: invalid daily limit
+PASS: mean self-assessment
+PASS: all lowest aspects selected
+PASS: invalid self-assessment
+PASS: step completion summary
+PASS: no steps
+PASS: repeat attempt does not double-count
+PASS: latest answer wins independently of input order
+PASS: all three mastery criteria
+PASS: incomplete lesson
+PASS: course totals
+PASS: course export row
+PASS: late deadline
+PASS: today deadline
+PASS: three day deadline
+PASS: later deadline
+PASS: finished excluded from deadlines
+PASS: Moscow to UTC
+PASS: midnight next day
+PASS: calendar text escaping
+PASS: UTF-8 calendar unfolding
+PASS: calendar line byte limit
+PASS: calendar start in UTC
+PASS: calendar terminator
+PASS: one calendar event
+PASS: invalid calendar interval
+PASS: password spaces preserved
+PASS: password array rejected
+PASS: oversize password rejected
+PASS: NUL in password rejected
+PASS: array form value rejected
+PASS: scalar default
+PASS: array scalar rejected
+PASS: current password stamp
+PASS: password change invalidates old session
+PASS: legacy session rejected
+PASS: malformed session rejected
+PASS: minimum file size
+PASS: maximum file size
+PASS: empty file rejected
+PASS: oversize file rejected
+PASS: exact storage quota allowed
+PASS: storage overflow rejected
+PASS: negative usage rejected
+PASS: PDF MIME allowed
+PASS: PHP MIME rejected
+PASS: browser fake path removed
+PASS: directory component removed
+PASS: control character in name rejected
+PASS: dot-dot name rejected
+PASS: long filename rejected
+PASS: empty account suggests first task
+PASS: empty account suggests recording data
+PASS: overdue before routine advice
+PASS: revision prioritized
+PASS: near deadline with unscheduled task
+PASS: unscheduled task without urgent deadline
+PASS: below 70 percent threshold
+PASS: 70 percent boundary
+PASS: above 130 percent threshold
+PASS: 130 percent boundary
+PASS: two days insufficient for comparison
+PASS: zero plan not interpreted as overload
+PASS: active task and no focus session
+PASS: incorrect answer triggers review
+PASS: all correct no repeat advice
+PASS: balanced account gets neutral next step
+PASS: case-insensitive extension
+PASS: PHP extension denied even if plain text
+PASS: extension and MIME must agree
+No syntax errors detected in app/study_views.php
+No syntax errors detected in app/advice.php
+No syntax errors detected in app/config.example.php
+No syntax errors detected in app/security.php
+No syntax errors detected in app/export.php
+No syntax errors detected in app/planning.php
+No syntax errors detected in app/content.php
+No syntax errors detected in app/planning_views.php
+No syntax errors detected in app/actions.php
+No syntax errors detected in app/seed.php
+No syntax errors detected in app/study.php
+No syntax errors detected in app/core.php
+No syntax errors detected in app/planning_actions.php
+No syntax errors detected in app/analytics.php
+No syntax errors detected in app/calendar_export.php
+No syntax errors detected in app/views.php
+No syntax errors detected in app/progress.php
+No syntax errors detected in public/index.php
+app/actions.php                       137   126
+app/advice.php                         78    63
+app/analytics.php                     116    85
+app/calendar_export.php                82    59
+app/content.php                         9     7
+app/core.php                          128    98
+app/export.php                         56    43
+app/planning.php                      237   167
+app/planning_actions.php              365   265
+app/planning_views.php                474   403
+app/progress.php                      218   167
+app/security.php                       62    30
+app/study.php                         186   137
+app/study_views.php                   195   159
+app/views.php                         232   225
+public/assets/app.js                   24    18
+public/index.php                      135   127
+TOTAL physical=2734; counted=2179
+PASS: public home
+PASS: public faq
+PASS: public about
+PASS: public feedback
+PASS: public login
+PASS: public register
+PASS: authentication required dashboard
+PASS: authentication required smart_plan
+PASS: authentication required steps
+PASS: authentication required habits
+PASS: authentication required weekly_review
+PASS: authentication required notes
+PASS: authentication required course_progress
+PASS: authentication required deadlines
+PASS: authentication required recommendations
+PASS: authentication required admin_security
+PASS: authentication required questions
+PASS: authentication required calendar_download
+PASS: authentication required export
+PASS: authentication required download
+PASS: missing CSRF rejected
+PASS: unknown page 404
+PASS: array CSRF rejected
+PASS: array page rejected
+PASS: privacy response headers

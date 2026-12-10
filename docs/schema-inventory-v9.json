@@ -1,0 +1,33 @@
+{
+  "tables": 26,
+  "foreign_key_references": 34,
+  "named_indexes": 15,
+  "tables_list": [
+    "roles",
+    "users",
+    "categories",
+    "goals",
+    "tasks",
+    "focus_sessions",
+    "lessons",
+    "lesson_progress",
+    "quiz_questions",
+    "quiz_attempts",
+    "feedback",
+    "attachments",
+    "audit_log",
+    "schedule_blocks",
+    "reflections",
+    "submissions",
+    "task_steps",
+    "habits",
+    "habit_checks",
+    "weekly_reviews",
+    "learning_notes",
+    "request_limits",
+    "notification_reads",
+    "study_groups",
+    "group_members",
+    "group_assignments"
+  ]
+}

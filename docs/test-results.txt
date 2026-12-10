@@ -1,0 +1,154 @@
+TimeStudy, редакция 3. Автономные тесты и HTTP smoke на локальном PHP.
+PHP 8.4.24 (cli) (built: Jul 31 2026 05:11:11) (NTS)
+PDO drivers: 
+
+PASS: HTML escaping
+PASS: quadrant 1
+PASS: quadrant 2
+PASS: quadrant 3
+PASS: quadrant 4
+PASS: valid date
+PASS: valid duration
+PASS: invalid date rejected
+PASS: invalid duration rejected
+PASS: XML escaping
+PASS: XLSX ZIP signature
+PASS: DOCX ZIP signature
+PASS: midnight
+PASS: time conversion
+PASS: last minute
+PASS: reject invalid hour
+PASS: reject invalid minute
+PASS: reject ambiguous format
+PASS: time label
+PASS: week Thursday
+PASS: week Sunday
+PASS: invalid week date
+PASS: adjacent blocks
+PASS: one-minute overlap
+PASS: contained block
+PASS: previous adjacent block
+PASS: negative variance
+PASS: positive variance
+PASS: zero tasks
+PASS: completion rounding
+PASS: reversed report period
+PASS: too long report period
+PASS: invalid report date
+PASS: include empty days
+PASS: aggregate separate indicators
+PASS: empty day
+PASS: export correct row
+PASS: weekday bitmask
+PASS: duplicate weekday ignored
+PASS: empty weekday mask rejected
+PASS: invalid weekday rejected
+PASS: non-scalar weekday rejected
+PASS: scheduled Wednesday
+PASS: unscheduled Thursday
+PASS: before start
+PASS: habit completion and streak
+PASS: best streak across non-scheduled days
+PASS: reversed habit period
+PASS: invalid calendar date
+PASS: empty calendar
+PASS: overlapping occupied intervals merged
+PASS: clip busy blocks at workday edges
+PASS: fully occupied day
+PASS: reversed workday
+PASS: deadlines then remaining task
+PASS: first free slot
+PASS: no overlap with class
+PASS: daily study limit respected
+PASS: all tasks placed
+PASS: existing scheduled minutes subtracted
+PASS: overdue task not silently rescheduled
+PASS: unplaced effort retained
+PASS: importance breaks equal deadline
+PASS: rest gap inserted
+PASS: does not schedule in past today
+PASS: completed tasks excluded
+PASS: invalid daily limit
+PASS: mean self-assessment
+PASS: all lowest aspects selected
+PASS: invalid self-assessment
+PASS: step completion summary
+PASS: no steps
+PASS: repeat attempt does not double-count
+PASS: latest answer wins independently of input order
+PASS: all three mastery criteria
+PASS: incomplete lesson
+PASS: course totals
+PASS: course export row
+PASS: late deadline
+PASS: today deadline
+PASS: three day deadline
+PASS: later deadline
+PASS: finished excluded from deadlines
+PASS: Moscow to UTC
+PASS: midnight next day
+PASS: calendar text escaping
+PASS: UTF-8 calendar unfolding
+PASS: calendar line byte limit
+PASS: calendar start in UTC
+PASS: calendar terminator
+PASS: one calendar event
+PASS: invalid calendar interval
+
+PASS: public home
+PASS: public faq
+PASS: public about
+PASS: public feedback
+PASS: public login
+PASS: public register
+PASS: authentication required dashboard
+PASS: authentication required smart_plan
+PASS: authentication required steps
+PASS: authentication required habits
+PASS: authentication required weekly_review
+PASS: authentication required notes
+PASS: authentication required course_progress
+PASS: authentication required deadlines
+PASS: authentication required admin_security
+PASS: authentication required questions
+PASS: authentication required calendar_download
+PASS: authentication required export
+PASS: authentication required download
+PASS: missing CSRF rejected
+PASS: unknown page 404
+
+No syntax errors detected in app/study_views.php
+No syntax errors detected in app/config.example.php
+No syntax errors detected in app/export.php
+No syntax errors detected in app/planning.php
+No syntax errors detected in app/content.php
+No syntax errors detected in app/planning_views.php
+No syntax errors detected in app/actions.php
+No syntax errors detected in app/seed.php
+No syntax errors detected in app/study.php
+No syntax errors detected in app/core.php
+No syntax errors detected in app/planning_actions.php
+No syntax errors detected in app/analytics.php
+No syntax errors detected in app/calendar_export.php
+No syntax errors detected in app/views.php
+No syntax errors detected in app/progress.php
+No syntax errors detected in public/index.php
+
+app/actions.php                       122   113
+app/analytics.php                     116    85
+app/calendar_export.php                82    59
+app/content.php                         9     7
+app/core.php                          112    84
+app/export.php                         56    43
+app/planning.php                      237   167
+app/planning_actions.php              365   265
+app/planning_views.php                474   403
+app/progress.php                      218   167
+app/study.php                         183   134
+app/study_views.php                   195   159
+app/views.php                         232   225
+public/assets/app.js                   24    18
+public/index.php                      129   121
+TOTAL physical=2554; counted=2050
+
+SQL tables: 22
