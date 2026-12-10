@@ -1,0 +1,66 @@
+{
+  "method": "Rendering PHP HTTP responses with real temporary SQLite test records; Chromium HTML/CSS only, no JS/navigation",
+  "test_records": true,
+  "checks": [
+    {
+      "route": "group_assignments",
+      "width": 1440,
+      "file": "group_assignments-1440.png",
+      "status": "PASS"
+    },
+    {
+      "route": "review_work",
+      "width": 1440,
+      "file": "review_work-1440.png",
+      "status": "PASS"
+    },
+    {
+      "route": "teacher_stats",
+      "width": 1440,
+      "file": "teacher_stats-1440.png",
+      "status": "PASS"
+    },
+    {
+      "route": "teacher_groups",
+      "width": 1440,
+      "file": "teacher_groups-1440.png",
+      "status": "PASS"
+    },
+    {
+      "route": "admin_groups",
+      "width": 1440,
+      "file": "admin_groups-1440.png",
+      "status": "PASS"
+    },
+    {
+      "route": "group_assignments",
+      "width": 390,
+      "file": "group_assignments-390.png",
+      "status": "PASS"
+    },
+    {
+      "route": "review_work",
+      "width": 390,
+      "file": "review_work-390.png",
+      "status": "PASS"
+    },
+    {
+      "route": "teacher_stats",
+      "width": 390,
+      "file": "teacher_stats-390.png",
+      "status": "PASS"
+    },
+    {
+      "route": "teacher_groups",
+      "width": 390,
+      "file": "teacher_groups-390.png",
+      "status": "PASS"
+    },
+    {
+      "route": "admin_groups",
+      "width": 390,
+      "file": "admin_groups-390.png",
+      "status": "PASS"
+    }
+  ]
+}
