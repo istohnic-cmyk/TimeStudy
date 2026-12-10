@@ -1,0 +1,102 @@
+{
+  "method": "Rendering PHP HTTP responses with real temporary SQLite test records; Chromium HTML/CSS only, no JS/navigation",
+  "test_records": true,
+  "checks": [
+    {
+      "route": "dashboard",
+      "width": 1440,
+      "file": "dashboard-1440.png",
+      "status": "PASS"
+    },
+    {
+      "route": "agenda",
+      "width": 1440,
+      "file": "agenda-1440.png",
+      "status": "PASS"
+    },
+    {
+      "route": "inbox",
+      "width": 1440,
+      "file": "inbox-1440.png",
+      "status": "PASS"
+    },
+    {
+      "route": "tasks",
+      "width": 1440,
+      "file": "tasks-1440.png",
+      "status": "PASS"
+    },
+    {
+      "route": "schedule",
+      "width": 1440,
+      "file": "schedule-1440.png",
+      "status": "PASS"
+    },
+    {
+      "route": "course_progress",
+      "width": 1440,
+      "file": "course_progress-1440.png",
+      "status": "PASS"
+    },
+    {
+      "route": "review_work",
+      "width": 1440,
+      "file": "review_work-1440.png",
+      "status": "PASS"
+    },
+    {
+      "route": "admin_users",
+      "width": 1440,
+      "file": "admin_users-1440.png",
+      "status": "PASS"
+    },
+    {
+      "route": "dashboard",
+      "width": 390,
+      "file": "dashboard-390.png",
+      "status": "PASS"
+    },
+    {
+      "route": "agenda",
+      "width": 390,
+      "file": "agenda-390.png",
+      "status": "PASS"
+    },
+    {
+      "route": "inbox",
+      "width": 390,
+      "file": "inbox-390.png",
+      "status": "PASS"
+    },
+    {
+      "route": "tasks",
+      "width": 390,
+      "file": "tasks-390.png",
+      "status": "PASS"
+    },
+    {
+      "route": "schedule",
+      "width": 390,
+      "file": "schedule-390.png",
+      "status": "PASS"
+    },
+    {
+      "route": "course_progress",
+      "width": 390,
+      "file": "course_progress-390.png",
+      "status": "PASS"
+    },
+    {
+      "route": "review_work",
+      "width": 390,
+      "file": "review_work-390.png",
+      "status": "PASS"
+    },
+    {
+      "route": "admin_users",
+      "width": 390,
+      "file": "admin_users-390.png",
+      "status": "PASS"
+    }
+  ]
+}
